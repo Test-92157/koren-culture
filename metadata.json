@@ -1,0 +1,6 @@
+{
+  "name": "Eat Yeot!! Must-do before exam",
+  "description": "A warm storybook guide for international students exploring why Korean students eat Yeot before exams, featuring 4 swipeable story cards, a 5-question Myth or Fact quiz, and 3 English expressions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
